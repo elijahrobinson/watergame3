@@ -21,10 +21,19 @@
         </section>
 
         <p class="game-instructions">
-            Move the bucket with your mouse, touch, or arrow keys. Catch blue drops for 1 point; red drops cost 2. Score 20 points in 30 seconds to win.
+            Move the bucket with your mouse, touch, or arrow keys. Small blue drops are worth 1 point, medium drops 2, and large drops 3. Red drops cost 2. Score 20 points in 30 seconds to win.
         </p>
         <div id="game-container" role="group" aria-label="Game area. Move the bucket to catch falling water." tabindex="0">
+            <div class="sky-decoration" aria-hidden="true">
+                <span class="cloud cloud-one"></span>
+                <span class="cloud cloud-two"></span>
+                <span class="cloud cloud-three"></span>
+                <span class="bird bird-one"></span>
+                <span class="bird bird-two"></span>
+                <span class="bird bird-three"></span>
+            </div>
             <div id="confetti-container" aria-hidden="true"></div>
+            <div id="milestone-message" aria-live="polite">Halfway there! Faster drops ahead!</div>
             <div id="bucket" aria-hidden="true"></div>
         </div>
         <p id="game-message" role="status" aria-live="polite">Press Start Game when you're ready.</p>

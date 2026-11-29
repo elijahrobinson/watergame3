@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Drop Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="game-wrapper">
+        <img class="brand-logo" src="img/cw_logo-horizontal.png" alt="charity: water">
+        <h1 class="game-title">Water Drop</h1>
+        <p class="game-tagline">Catch clean water. Avoid contaminated drops!</p>
+        <section class="score-panel" aria-label="Game status">
+            <div class="score">Score: <span id="score" aria-live="polite">0</span></div>
+            <div class="timer">Time: <span id="time">30</span>s</div>
+            <div class="game-controls">
+                <button id="start-btn" type="button">Start Game</button>
+                <button id="reset-btn" type="button">Reset</button>
+            </div>
+        </section>
+
+        <p class="game-instructions">
+            Move the bucket with your mouse, touch, or arrow keys. Catch blue drops for 1 point; red drops cost 2. Score 20 points in 30 seconds to win.
+        </p>
+        <div id="game-container" role="group" aria-label="Game area. Move the bucket to catch falling water." tabindex="0">
+            <div id="confetti-container" aria-hidden="true"></div>
+            <div id="bucket" aria-hidden="true"></div>
+        </div>
+        <p id="game-message" role="status" aria-live="polite">Press Start Game when you're ready.</p>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
